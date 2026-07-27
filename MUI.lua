@@ -1,0 +1,1 @@
+script_key="MUIHUB-F6E22C31-MONTHLY"; loadstring(game:HttpGet("https://main.muihub.site/script.lua"))();
