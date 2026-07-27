@@ -1,0 +1,32 @@
+Modules/GUI.lua
+local GUI = {}
+
+function GUI:Init()
+
+    print("GUI Loaded")
+
+end
+
+return GUI
+Modules/Theme.lua
+return {
+
+    Background = Color3.fromRGB(30,30,30),
+
+    Accent = Color3.fromRGB(0,170,255)
+
+}
+Tabs/Home.lua
+local Home = {}
+
+function Home:Load()
+
+    print("Home")
+
+end
+
+return Home
+Main.lua
+local GUI = require(script.Modules.GUI)
+
+GUI:Init()
